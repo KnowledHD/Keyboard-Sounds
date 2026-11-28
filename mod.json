@@ -1,0 +1,56 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "knowledhd.keyboard-sounds",
+    "name": "Keyboard Sounds",
+    "version": "v1.0.0",
+    "developer": "KnowledHD",
+    "description": "Plays keyboard sounds as you type or press keys, with its own volume.",
+    "resources": {
+        "files": [
+            "resources/*.wav",
+            "resources/*.json"
+        ]
+    },
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Enabled",
+            "default": true
+        },
+        "mode": {
+            "type": "string",
+            "name": "Mode",
+            "description": "Individual: uses key1.wav, key2.wav, etc. Keypack: uses keyboard.wav with its config.json.",
+            "default": "Individual",
+            "one-of": ["Individual", "Keypack"]
+        },
+        "outside-text": {
+            "type": "bool",
+            "name": "Play Outside Text Boxes",
+            "description": "If enabled, keys also make sound outside text boxes (menus, levels, etc.).",
+            "default": false
+        },
+        "disable-ingame": {
+            "type": "bool",
+            "name": "Disable In-Game",
+            "default": false
+        },
+        "volume": {
+            "type": "int",
+            "name": "Volume",
+            "default": 50,
+            "min": 1,
+            "max": 100,
+            "control": {
+                "slider": true,
+                "input": true
+            }
+        }
+    }
+}
