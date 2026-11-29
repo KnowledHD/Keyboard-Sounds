@@ -11,6 +11,9 @@
     "version": "v1.0.0",
     "developer": "KnowledHD",
     "description": "Plays keyboard sounds as you type or press keys, with its own volume.",
+    "links": {
+        "source": "https://github.com/KnowledHD/Keyboard-Sounds"
+    },
     "resources": {
         "files": [
             "resources/*.wav",
